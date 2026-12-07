@@ -1,5 +1,4 @@
 discord.py
 aiohttp
-requests
 gdown
-mega.py
+yt-dlp
